@@ -1,0 +1,19 @@
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "mac": "2.2091",
+        "win": "2.2091",
+        "android": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "parel.autodeco",
+    "name": "Auto Deco",
+    "version": "v0.1.0",
+    "developer": "Parel",
+    "description": "An in-editor Auto Deco menu prototype for Geometry Dash.",
+    "tags": [
+        "editor",
+        "enhancement"
+    ],
+    "dependencies": {}
+}
