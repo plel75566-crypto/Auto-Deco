@@ -1,4 +1,4 @@
-Build Auto Deco
+name: Build Auto Deco
 
 on:workflow_dispatch:push:branches: [ main ]
 
@@ -9,16 +9,15 @@ jobs:build:runs-on: ubuntu-lateststeps:- uses: actions/checkout@v4
     uses: geode-sdk/build-geode-mod@main
     with:
       target: Android64
-      sdk: latest
 
   - name: Upload Geode file
     uses: actions/upload-artifact@v4
     with:
       name: Auto-Deco-Android
-      path: ${{ steps.build.outputs.build-output }}/*.geode
+      path: build/**/*.geode
       if-no-files-found: error
 
-writing{variant="standard" title="Auto Deco Android Build Workflow" id="72941"}
+writing{variant="standard" title="Auto Deco Android Build" id="58321"}
 name: Build Auto Deco
 
 on:
@@ -37,11 +36,10 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
-          sdk: latest
 
       - name: Upload Geode file
         uses: actions/upload-artifact@v4
         with:
           name: Auto-Deco-Android
-          path: ${{ steps.build.outputs.build-output }}/*.geode
+          path: build/**/*.geode
           if-no-files-found: error
